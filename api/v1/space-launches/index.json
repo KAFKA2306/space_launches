@@ -1,8 +1,8 @@
 {
   "coverage": {
     "authorization_record_count": 5,
-    "completed_2024_plus": 509,
-    "completed_launch_count": 509,
+    "completed_2024_plus": 510,
+    "completed_launch_count": 510,
     "first_launch_date": "2024-01-02",
     "last_launch_date": "2026-11-29",
     "live_primary_source_count": 6,
@@ -10,16 +10,16 @@
     "operator_counts": {
       "Blue Origin": 17,
       "Rocket Lab": 54,
-      "SpaceX": 438
+      "SpaceX": 439
     },
     "planned_rocketlab_count": 13,
     "primary_source_count": 16,
     "reuse_event_count": 11,
     "reviewed_primary_source_count": 10,
-    "us_launch_count": 447
+    "us_launch_count": 448
   },
   "dataset": "Reusable launch primary evidence",
-  "retrieved_at": "2026-11-30T01:58:35.330982+00:00",
+  "retrieved_at": "2026-12-01T09:24:40.817474+00:00",
   "rules": [
     "completed and planned missions are separate tables",
     "launch cadence is derived only from completed mission dates",
