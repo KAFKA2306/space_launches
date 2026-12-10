@@ -6,7 +6,7 @@
       "operator": "SpaceX",
       "scope": "Legacy commercial space license transitioned to Part 450; Part 450 permits portfolio-style authorization across approved vehicle configurations, mission profiles and sites.",
       "source_id": "faa-part450-transition",
-      "source_sha256": "d56d1d4e5ddc63da169e5d401785297dc0aed1ff653df8268ff1f83544028b78",
+      "source_sha256": "0a3cf42882a9fac81764d107a33dd723cac92a0d09131d6747907f30e3396c1c",
       "source_url": "https://www.faa.gov/newsroom/faa-streamlines-commercial-space-license-approvals",
       "source_verification_mode": "live_fetched_primary",
       "vehicle_program": "Falcon 9 / Falcon Heavy"
@@ -17,7 +17,7 @@
       "operator": "Blue Origin",
       "scope": "Legacy commercial space license transitioned to Part 450.",
       "source_id": "faa-part450-transition",
-      "source_sha256": "d56d1d4e5ddc63da169e5d401785297dc0aed1ff653df8268ff1f83544028b78",
+      "source_sha256": "0a3cf42882a9fac81764d107a33dd723cac92a0d09131d6747907f30e3396c1c",
       "source_url": "https://www.faa.gov/newsroom/faa-streamlines-commercial-space-license-approvals",
       "source_verification_mode": "live_fetched_primary",
       "vehicle_program": "New Shepard"
@@ -28,7 +28,7 @@
       "operator": "Rocket Lab",
       "scope": "Legacy commercial space license transitioned to Part 450.",
       "source_id": "faa-part450-transition",
-      "source_sha256": "d56d1d4e5ddc63da169e5d401785297dc0aed1ff653df8268ff1f83544028b78",
+      "source_sha256": "0a3cf42882a9fac81764d107a33dd723cac92a0d09131d6747907f30e3396c1c",
       "source_url": "https://www.faa.gov/newsroom/faa-streamlines-commercial-space-license-approvals",
       "source_verification_mode": "live_fetched_primary",
       "vehicle_program": "Electron"
@@ -39,7 +39,7 @@
       "operator": "Blue Origin",
       "scope": "Orbital missions from Cape Canaveral Space Force Station with a reusable New Glenn first stage landing on an Atlantic barge.",
       "source_id": "faa-general-statements",
-      "source_sha256": "721eaaff882bc779a6064ddebc39466abeb8ace232698dda14d64557f33f87bd",
+      "source_sha256": "6fcd38ca352beea83caf20d7255ae32f7fba9b60857c3b6b15b6da5b053687d5",
       "source_url": "https://www.faa.gov/newsroom/statements/general-statements",
       "source_verification_mode": "live_fetched_primary",
       "validity_text": "valid for five years",
@@ -51,7 +51,7 @@
       "operator": "SpaceX",
       "scope": "Flight 7 profile from Boca Chica including Super Heavy launch-site catch attempt and Starship controlled entry/water landing profile.",
       "source_id": "faa-general-statements",
-      "source_sha256": "721eaaff882bc779a6064ddebc39466abeb8ace232698dda14d64557f33f87bd",
+      "source_sha256": "6fcd38ca352beea83caf20d7255ae32f7fba9b60857c3b6b15b6da5b053687d5",
       "source_url": "https://www.faa.gov/newsroom/statements/general-statements",
       "source_verification_mode": "live_fetched_primary",
       "vehicle_program": "Starship / Super Heavy"
