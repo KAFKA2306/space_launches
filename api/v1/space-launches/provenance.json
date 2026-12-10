@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-09T04:50:30.003130+00:00",
+  "retrieved_at": "2026-12-10T08:52:41.994783+00:00",
   "reviewed_sources": [
     {
       "evidence_path": "data/blue-origin-launches.json",
@@ -107,15 +107,15 @@
   "sources": [
     {
       "content_type": "application/json",
-      "evidence_path": "raw/objects/03d2034529dc570f3dd8a14a2a72e241d0f080f06a2cc9f28b04273d994da170.json",
+      "evidence_path": "raw/objects/8aaed3be48aa6948518af64cc55c01eaae25d07173dc3cb8d291a6cb133ec51a.json",
       "publisher": "SpaceX",
-      "sha256": "03d2034529dc570f3dd8a14a2a72e241d0f080f06a2cc9f28b04273d994da170",
-      "size_bytes": 2869955,
+      "sha256": "8aaed3be48aa6948518af64cc55c01eaae25d07173dc3cb8d291a6cb133ec51a",
+      "size_bytes": 2875314,
       "source_id": "spacex-launches",
       "source_url": "https://content.spacex.com/api/spacex-website/launches-page-tiles",
       "storage_transform": "none",
-      "upstream_sha256": "03d2034529dc570f3dd8a14a2a72e241d0f080f06a2cc9f28b04273d994da170",
-      "upstream_size_bytes": 2869955,
+      "upstream_sha256": "8aaed3be48aa6948518af64cc55c01eaae25d07173dc3cb8d291a6cb133ec51a",
+      "upstream_size_bytes": 2875314,
       "verification_mode": "live_fetched_primary"
     },
     {
@@ -127,33 +127,33 @@
       "source_id": "rocketlab-launches",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "storage_transform": "strip_script_style_and_redact_credentials",
-      "upstream_sha256": "7efb2af3bba81c1efb646eeb391f70c62ed35aefd2f1f8ead7a3ac27f43d3be5",
+      "upstream_sha256": "04ca97b074d09bc64c399562ab9e49a94fea0da3335ef975e9ed15191ec40d53",
       "upstream_size_bytes": 199885,
       "verification_mode": "live_fetched_primary"
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/d56d1d4e5ddc63da169e5d401785297dc0aed1ff653df8268ff1f83544028b78.html",
+      "evidence_path": "raw/objects/0a3cf42882a9fac81764d107a33dd723cac92a0d09131d6747907f30e3396c1c.html",
       "publisher": "Federal Aviation Administration",
-      "sha256": "d56d1d4e5ddc63da169e5d401785297dc0aed1ff653df8268ff1f83544028b78",
+      "sha256": "0a3cf42882a9fac81764d107a33dd723cac92a0d09131d6747907f30e3396c1c",
       "size_bytes": 102609,
       "source_id": "faa-part450-transition",
       "source_url": "https://www.faa.gov/newsroom/faa-streamlines-commercial-space-license-approvals",
       "storage_transform": "strip_script_style_and_redact_credentials",
-      "upstream_sha256": "155a40d8e873227bc85714926e274ad46ff5d082628f8f85d4d1262e76327500",
+      "upstream_sha256": "dd3f0a7f63c4ab34b9beba1f223d58f7825601b108dfbe0b1f1aa252b33889e8",
       "upstream_size_bytes": 108962,
       "verification_mode": "live_fetched_primary"
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/721eaaff882bc779a6064ddebc39466abeb8ace232698dda14d64557f33f87bd.html",
+      "evidence_path": "raw/objects/6fcd38ca352beea83caf20d7255ae32f7fba9b60857c3b6b15b6da5b053687d5.html",
       "publisher": "Federal Aviation Administration",
-      "sha256": "721eaaff882bc779a6064ddebc39466abeb8ace232698dda14d64557f33f87bd",
+      "sha256": "6fcd38ca352beea83caf20d7255ae32f7fba9b60857c3b6b15b6da5b053687d5",
       "size_bytes": 513405,
       "source_id": "faa-general-statements",
       "source_url": "https://www.faa.gov/newsroom/statements/general-statements",
       "storage_transform": "strip_script_style_and_redact_credentials",
-      "upstream_sha256": "1def2435ba7090ef757b45d2d126a81fa1dbc8821ae34941da0145e86987c047",
+      "upstream_sha256": "ce4ae7c1dd4396a67c7c3e7cc76d2d151f132619d6befe458c7c99cef05fca8c",
       "upstream_size_bytes": 519758,
       "verification_mode": "live_fetched_primary"
     },
@@ -172,14 +172,14 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/aec88806d72ee5666dd371812e09cc589b35450d9b3a3084e0361093615aa3b1.html",
+      "evidence_path": "raw/objects/33cb994f031e7266ed90d766a42a198ffe510403aa17e4a133be58c47a7869b3.html",
       "publisher": "Rocket Lab",
-      "sha256": "aec88806d72ee5666dd371812e09cc589b35450d9b3a3084e0361093615aa3b1",
+      "sha256": "33cb994f031e7266ed90d766a42a198ffe510403aa17e4a133be58c47a7869b3",
       "size_bytes": 72382,
       "source_id": "rocketlab-four-of-a-kind",
       "source_url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-electron-mission-of-busy-2024-launch-schedule/",
       "storage_transform": "strip_script_style_and_redact_credentials",
-      "upstream_sha256": "659d2ebd5bc6780bb1953eb64078c1e7cfacc8ce4b51c217cedcd34635db00f8",
+      "upstream_sha256": "80db91b03ce12f3336120fa24abdbe0f1d54e65cca68eaa64632bc29b69fefba",
       "upstream_size_bytes": 76067,
       "verification_mode": "live_fetched_primary"
     }
