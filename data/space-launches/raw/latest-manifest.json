@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-20T23:38:59.239925+00:00",
+  "retrieved_at": "2026-12-22T02:11:39.647089+00:00",
   "schema_version": 1,
   "sources": [
     {
@@ -17,15 +17,15 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/4279dcc970c4ed0f80e0e9473d7e74e050e2b1b97bdb188e9fdbdf6225757587.html",
+      "evidence_path": "raw/objects/cec14451c51db4e80eb632b9a83a8ee8fd8699ea4a3768e9366906a61d36b189.html",
       "publisher": "Rocket Lab",
-      "sha256": "4279dcc970c4ed0f80e0e9473d7e74e050e2b1b97bdb188e9fdbdf6225757587",
-      "size_bytes": 203321,
+      "sha256": "cec14451c51db4e80eb632b9a83a8ee8fd8699ea4a3768e9366906a61d36b189",
+      "size_bytes": 203325,
       "source_id": "rocketlab-launches",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "storage_transform": "strip_script_style_and_redact_credentials",
-      "upstream_sha256": "8a1105d2414178956c2b490305af7901a8357ce412b1a0e714a9b543cdd7f68d",
-      "upstream_size_bytes": 205869,
+      "upstream_sha256": "41f9f1821e94c7c7fa3f2be2f9dc2a855d6ca08cadd1be8de7414fbaf0829047",
+      "upstream_size_bytes": 205873,
       "verification_mode": "live_fetched_primary"
     },
     {
@@ -69,14 +69,14 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/27f24919318e902aed423e78fce56ec88ecc33f64983aa4330d2a2aee4c1c2d2.html",
+      "evidence_path": "raw/objects/1e28e024f3db030eb21479909d7eec9f21c94979b70ced59976f54a64bb7da2e.html",
       "publisher": "Rocket Lab",
-      "sha256": "27f24919318e902aed423e78fce56ec88ecc33f64983aa4330d2a2aee4c1c2d2",
+      "sha256": "1e28e024f3db030eb21479909d7eec9f21c94979b70ced59976f54a64bb7da2e",
       "size_bytes": 74792,
       "source_id": "rocketlab-four-of-a-kind",
       "source_url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-electron-mission-of-busy-2024-launch-schedule/",
       "storage_transform": "strip_script_style_and_redact_credentials",
-      "upstream_sha256": "420e3e19e68f7f54f6ff20e1763d17196bf7dfdfde46bc876b62823751ce2a93",
+      "upstream_sha256": "df374cf8ba5de30d120617a06de150fd0c44bf065ca2817761da009ed9b5af20",
       "upstream_size_bytes": 78477,
       "verification_mode": "live_fetched_primary"
     }
