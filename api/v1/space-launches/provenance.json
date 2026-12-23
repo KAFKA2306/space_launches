@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-22T02:11:39.647089+00:00",
+  "retrieved_at": "2026-12-23T00:32:02.953741+00:00",
   "reviewed_sources": [
     {
       "evidence_path": "data/blue-origin-launches.json",
@@ -107,15 +107,15 @@
   "sources": [
     {
       "content_type": "application/json",
-      "evidence_path": "raw/objects/868f6b7b12b0a929f9145220b3cc2e2206e426d483cd5d7c316db150fe48faf6.json",
+      "evidence_path": "raw/objects/b695da85dee76d118ee4df1977550bdbcbd37b99eddeb1a6bd1ef6f8bcf50b77.json",
       "publisher": "SpaceX",
-      "sha256": "868f6b7b12b0a929f9145220b3cc2e2206e426d483cd5d7c316db150fe48faf6",
-      "size_bytes": 2889459,
+      "sha256": "b695da85dee76d118ee4df1977550bdbcbd37b99eddeb1a6bd1ef6f8bcf50b77",
+      "size_bytes": 2889466,
       "source_id": "spacex-launches",
       "source_url": "https://content.spacex.com/api/spacex-website/launches-page-tiles",
       "storage_transform": "none",
-      "upstream_sha256": "868f6b7b12b0a929f9145220b3cc2e2206e426d483cd5d7c316db150fe48faf6",
-      "upstream_size_bytes": 2889459,
+      "upstream_sha256": "b695da85dee76d118ee4df1977550bdbcbd37b99eddeb1a6bd1ef6f8bcf50b77",
+      "upstream_size_bytes": 2889466,
       "verification_mode": "live_fetched_primary"
     },
     {
@@ -127,7 +127,7 @@
       "source_id": "rocketlab-launches",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "storage_transform": "strip_script_style_and_redact_credentials",
-      "upstream_sha256": "41f9f1821e94c7c7fa3f2be2f9dc2a855d6ca08cadd1be8de7414fbaf0829047",
+      "upstream_sha256": "b4e27203abe517f77b4931a01e0c5c7224e815a7e3735695cf4168d31b9f8b4e",
       "upstream_size_bytes": 205873,
       "verification_mode": "live_fetched_primary"
     },
@@ -172,14 +172,14 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/1e28e024f3db030eb21479909d7eec9f21c94979b70ced59976f54a64bb7da2e.html",
+      "evidence_path": "raw/objects/ecbf4b21bacc1f693e0e14081b6820124fc78edee6edbad15dbe7bf2616f9293.html",
       "publisher": "Rocket Lab",
-      "sha256": "1e28e024f3db030eb21479909d7eec9f21c94979b70ced59976f54a64bb7da2e",
+      "sha256": "ecbf4b21bacc1f693e0e14081b6820124fc78edee6edbad15dbe7bf2616f9293",
       "size_bytes": 74792,
       "source_id": "rocketlab-four-of-a-kind",
       "source_url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-electron-mission-of-busy-2024-launch-schedule/",
       "storage_transform": "strip_script_style_and_redact_credentials",
-      "upstream_sha256": "df374cf8ba5de30d120617a06de150fd0c44bf065ca2817761da009ed9b5af20",
+      "upstream_sha256": "40765aba47a2709810d44dcf9a75bc8c4dfd7141cd1339defeb52d6bd3c745d9",
       "upstream_size_bytes": 78477,
       "verification_mode": "live_fetched_primary"
     }
