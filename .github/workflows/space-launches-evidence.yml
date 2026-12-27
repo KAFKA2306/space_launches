@@ -121,7 +121,7 @@ jobs:
               assert hashlib.sha256(stored).hexdigest() == source['sha256']
               assert source['upstream_sha256']
               assert source['upstream_size_bytes'] >= source['size_bytes']
-              assert source['storage_transform'] in {'none', 'strip_script_style_and_redact_credentials'}
+              assert source['storage_transform'] in {'none', 'redact_jwt_and_contacts', 'strip_script_style_redact_credentials_jwt_and_contacts'}
           print(json.dumps(coverage, indent=2, sort_keys=True))
           PY
 

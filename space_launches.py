@@ -21,7 +21,7 @@ BLUE_ORIGIN = DATA_DIR / "blue-origin-launches.json"
 REUSE_EVENTS = DATA_DIR / "reuse-events.json"
 DEFAULT_DATA_ROOT = DATA_DIR / "space-launches"
 DEFAULT_API_DIR = ROOT / "api" / "v1" / "space-launches"
-USER_AGENT = "KAFKA2306 space-launches evidence 137051370+KAFKA2306@users.noreply.github.com"
+USER_AGENT = "KAFKA2306 space-launches evidence"
 START_DATE = date(2024, 1, 1)
 
 SOURCES = [
