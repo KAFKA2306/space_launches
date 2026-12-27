@@ -8,7 +8,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "NET 2027",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "Electron"
@@ -21,7 +21,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "NET 2027",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "Electron"
@@ -34,7 +34,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "NET February 2027",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "HASTE"
@@ -47,7 +47,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "NET June 2027",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "Electron"
@@ -60,7 +60,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "NET June 2027",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "Electron"
@@ -73,7 +73,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "Undisclosed",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "HASTE"
@@ -86,7 +86,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "Undisclosed",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "HASTE"
@@ -99,7 +99,33 @@
       "operator": "Rocket Lab",
       "planned_date_text": "Undisclosed",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
+      "source_url": "https://rocketlabcorp.com/missions/launches/",
+      "source_verification_mode": "live_fetched_primary",
+      "vehicle": "HASTE"
+    },
+    {
+      "customer": "Confidential",
+      "launch_site": "Launch Complex 1",
+      "mission": "The Fast And The Curious",
+      "mission_state": "planned",
+      "operator": "Rocket Lab",
+      "planned_date_text": "28 December 2026",
+      "source_id": "rocketlab-launches",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
+      "source_url": "https://rocketlabcorp.com/missions/launches/",
+      "source_verification_mode": "live_fetched_primary",
+      "vehicle": "Electron"
+    },
+    {
+      "customer": "Undisclosed",
+      "launch_site": "Launch Complex 2",
+      "mission": "HASTE",
+      "mission_state": "planned",
+      "operator": "Rocket Lab",
+      "planned_date_text": "Undisclosed",
+      "source_id": "rocketlab-launches",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "HASTE"
@@ -112,7 +138,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "Undisclosed",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "HASTE"
@@ -125,7 +151,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "Undisclosed",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "HASTE"
@@ -138,7 +164,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "Undisclosed",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "HASTE"
@@ -151,20 +177,7 @@
       "operator": "Rocket Lab",
       "planned_date_text": "Undisclosed",
       "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
-      "source_url": "https://rocketlabcorp.com/missions/launches/",
-      "source_verification_mode": "live_fetched_primary",
-      "vehicle": "HASTE"
-    },
-    {
-      "customer": "Undisclosed",
-      "launch_site": "Launch Complex 2",
-      "mission": "HASTE",
-      "mission_state": "planned",
-      "operator": "Rocket Lab",
-      "planned_date_text": "Undisclosed",
-      "source_id": "rocketlab-launches",
-      "source_sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "HASTE"

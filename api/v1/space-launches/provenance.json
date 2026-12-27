@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-27T12:04:23.809077+00:00",
+  "retrieved_at": "2026-12-27T23:58:57.857269+00:00",
   "reviewed_sources": [
     {
       "evidence_path": "data/blue-origin-launches.json",
@@ -120,15 +120,15 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9.html",
+      "evidence_path": "raw/objects/6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa.html",
       "publisher": "Rocket Lab",
-      "sha256": "52fb305b4d5da9ea14937fbd330796d64f24a2bb383f0243e7443e5c84c71da9",
-      "size_bytes": 203284,
+      "sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
+      "size_bytes": 204538,
       "source_id": "rocketlab-launches",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "storage_transform": "strip_script_style_redact_credentials_jwt_and_contacts",
-      "upstream_sha256": "9ac53bf1506d841adac17ee2ba9f07c4cbf6441a688787957c0b0c3df78f07f1",
-      "upstream_size_bytes": 205832,
+      "upstream_sha256": "7741e6b717f0c921d9bbad4d545fe52e0f568d7f739633c5970edfcb4318d5cb",
+      "upstream_size_bytes": 207086,
       "verification_mode": "live_fetched_primary"
     },
     {
@@ -172,15 +172,15 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/36d38532ad1651be0015b010a74665d71a534f4e64e854a386ac046e551320a0.html",
+      "evidence_path": "raw/objects/60e0862d92f1f74a56584d712ee84522e7185025397bc9e4c6606fea49ceddf9.html",
       "publisher": "Rocket Lab",
-      "sha256": "36d38532ad1651be0015b010a74665d71a534f4e64e854a386ac046e551320a0",
-      "size_bytes": 74645,
+      "sha256": "60e0862d92f1f74a56584d712ee84522e7185025397bc9e4c6606fea49ceddf9",
+      "size_bytes": 74724,
       "source_id": "rocketlab-four-of-a-kind",
       "source_url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-electron-mission-of-busy-2024-launch-schedule/",
       "storage_transform": "strip_script_style_redact_credentials_jwt_and_contacts",
-      "upstream_sha256": "578f931b0db997a9b9a78a23c1534d04cd7faf6429a53a7d2ec3e95a38227e91",
-      "upstream_size_bytes": 78330,
+      "upstream_sha256": "da1214ccdf74b1696927ed77419ee27e13119cc89a460f70fdc4e4d3611ee144",
+      "upstream_size_bytes": 78409,
       "verification_mode": "live_fetched_primary"
     }
   ]
