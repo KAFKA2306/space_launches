@@ -14,6 +14,11 @@ CREDENTIAL_PATTERNS: tuple[tuple[re.Pattern[bytes], bytes], ...] = (
     (re.compile(rb"AKIA[0-9A-Z]{16}"), b"[REDACTED_AWS_ACCESS_KEY]"),
     (re.compile(rb"gh[pousr]_[0-9A-Za-z_]{36,255}"), b"[REDACTED_GITHUB_TOKEN]"),
 )
+JWT_RE = re.compile(rb"eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+")
+EMAIL_RE = re.compile(rb"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+JWT_MARKER = b"[REDACTED]"
+TRANSFORM_HTML = "strip_script_style_redact_credentials_jwt_and_contacts"
+TRANSFORM_OTHER = "redact_jwt_and_contacts"
 
 
 def sha256(raw: bytes) -> str:
@@ -24,15 +29,24 @@ def canonical_json(value: object) -> bytes:
     return (json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode()
 
 
+def redact_jwt_and_contacts(raw: bytes) -> bytes:
+    # JWT-shaped values become a fixed marker; email-like contact addresses are removed.
+    return EMAIL_RE.sub(b"", JWT_RE.sub(JWT_MARKER, raw))
+
+
 def sanitize_html(raw: bytes) -> bytes:
     sanitized = SCRIPT_STYLE_RE.sub(b"", raw)
     for pattern, replacement in CREDENTIAL_PATTERNS:
         sanitized = pattern.sub(replacement, sanitized)
-    return sanitized
+    return redact_jwt_and_contacts(sanitized)
 
 
 def contains_high_confidence_credential(raw: bytes) -> bool:
     return any(pattern.search(raw) is not None for pattern, _ in CREDENTIAL_PATTERNS)
+
+
+def contains_jwt_or_contact(raw: bytes) -> bool:
+    return JWT_RE.search(raw) is not None or EMAIL_RE.search(raw) is not None
 
 
 def sanitize_source(source: dict[str, Any], data_root: Path) -> tuple[dict[str, Any], Path, Path]:
@@ -44,9 +58,14 @@ def sanitize_source(source: dict[str, Any], data_root: Path) -> tuple[dict[str, 
     content_type = str(source.get("content_type", ""))
     upstream_sha = str(source.get("upstream_sha256") or source["sha256"])
     upstream_size = int(source.get("upstream_size_bytes") or len(raw))
-    stored = sanitize_html(raw) if content_type in HTML_TYPES else raw
-    if contains_high_confidence_credential(stored):
-        raise ValueError(f"credential-like token remains after sanitization: {source['source_id']}")
+    is_html = content_type in HTML_TYPES
+    stored = sanitize_html(raw) if is_html else redact_jwt_and_contacts(raw)
+    if contains_high_confidence_credential(stored) or contains_jwt_or_contact(stored):
+        raise ValueError(f"credential-like token or contact address remains after sanitization: {source['source_id']}")
+    if is_html:
+        transform = TRANSFORM_HTML
+    else:
+        transform = TRANSFORM_OTHER if stored != raw else "none"
 
     stored_sha = sha256(stored)
     suffix = current_path.suffix
@@ -62,7 +81,7 @@ def sanitize_source(source: dict[str, Any], data_root: Path) -> tuple[dict[str, 
         "evidence_path": target_path.relative_to(data_root).as_posix(),
         "upstream_sha256": upstream_sha,
         "upstream_size_bytes": upstream_size,
-        "storage_transform": "strip_script_style_and_redact_credentials" if content_type in HTML_TYPES else "none",
+        "storage_transform": transform,
     }
     return updated, current_path, target_path
 
@@ -115,6 +134,8 @@ def check_tree(data_root: Path) -> None:
             raise ValueError(f"stored evidence hash mismatch: {source['source_id']}")
         if contains_high_confidence_credential(raw):
             raise ValueError(f"credential-like token in stored evidence: {source['source_id']}")
+        if contains_jwt_or_contact(raw):
+            raise ValueError(f"JWT-shaped value or contact address in stored evidence: {source['source_id']}")
         if str(source.get("content_type", "")) in HTML_TYPES and SCRIPT_STYLE_RE.search(raw):
             raise ValueError(f"script/style remains in stored HTML evidence: {source['source_id']}")
         referenced.add(path)
