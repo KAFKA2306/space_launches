@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-27T23:58:57.857269+00:00",
+  "retrieved_at": "2026-12-29T03:01:18.476115+00:00",
   "schema_version": 1,
   "sources": [
     {
@@ -24,7 +24,7 @@
       "source_id": "rocketlab-launches",
       "source_url": "https://rocketlabcorp.com/missions/launches/",
       "storage_transform": "strip_script_style_redact_credentials_jwt_and_contacts",
-      "upstream_sha256": "7741e6b717f0c921d9bbad4d545fe52e0f568d7f739633c5970edfcb4318d5cb",
+      "upstream_sha256": "0da626f2bf3679b0effcae58d979291ef1d74c55395b2cb9c189ca518715d38e",
       "upstream_size_bytes": 207086,
       "verification_mode": "live_fetched_primary"
     },
@@ -69,15 +69,15 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/60e0862d92f1f74a56584d712ee84522e7185025397bc9e4c6606fea49ceddf9.html",
+      "evidence_path": "raw/objects/c232c5ab22fcd0a553232fd461ca8354d371b0b1f2c85e8d98d4e9a4eb341685.html",
       "publisher": "Rocket Lab",
-      "sha256": "60e0862d92f1f74a56584d712ee84522e7185025397bc9e4c6606fea49ceddf9",
-      "size_bytes": 74724,
+      "sha256": "c232c5ab22fcd0a553232fd461ca8354d371b0b1f2c85e8d98d4e9a4eb341685",
+      "size_bytes": 74704,
       "source_id": "rocketlab-four-of-a-kind",
       "source_url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-electron-mission-of-busy-2024-launch-schedule/",
       "storage_transform": "strip_script_style_redact_credentials_jwt_and_contacts",
-      "upstream_sha256": "da1214ccdf74b1696927ed77419ee27e13119cc89a460f70fdc4e4d3611ee144",
-      "upstream_size_bytes": 78409,
+      "upstream_sha256": "50664660c71c1fe1f38cbf3ad039a818ca5a587b29b67966400051dd4c9c1d49",
+      "upstream_size_bytes": 78389,
       "verification_mode": "live_fetched_primary"
     }
   ]

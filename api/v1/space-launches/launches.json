@@ -8180,6 +8180,19 @@
       "source_url": "https://content.spacex.com/api/spacex-website/launches-page-tiles",
       "source_verification_mode": "live_fetched_primary",
       "vehicle": "Falcon 9"
+    },
+    {
+      "customer": "Confidential",
+      "launch_date": "2026-12-28",
+      "launch_site": "Launch Complex 1",
+      "mission": "The Fast And The Curious",
+      "mission_state": "completed",
+      "operator": "Rocket Lab",
+      "source_id": "rocketlab-launches",
+      "source_sha256": "6c9be74818fa52e4a5366536ac2217542e994785c9879edd74fbe810e9a71daa",
+      "source_url": "https://rocketlabcorp.com/missions/launches/",
+      "source_verification_mode": "live_fetched_primary",
+      "vehicle": "Electron"
     }
   ],
   "schema_version": 1
