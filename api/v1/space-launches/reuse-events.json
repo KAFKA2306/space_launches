@@ -24,7 +24,7 @@
       "operator": "Rocket Lab",
       "outcome": "successful_ocean_splashdown_and_recovery",
       "source_id": "rocketlab-four-of-a-kind",
-      "source_sha256": "3d8ca2e2e27b4778e141305f715d8f755f2d364b5f038387571fc646a0345806",
+      "source_sha256": "b7dfa7233467ac6c95c00f38411287f0f634ac7106b6ef1b79bb8c593f43e6df",
       "source_url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-electron-mission-of-busy-2024-launch-schedule/",
       "source_verification_mode": "live_fetched_primary",
       "stage": "first_stage",
