@@ -19,7 +19,7 @@
     "us_launch_count": 457
   },
   "dataset": "Reusable launch primary evidence",
-  "retrieved_at": "2027-01-01T01:26:18.356849+00:00",
+  "retrieved_at": "2027-01-02T01:14:32.994736+00:00",
   "rules": [
     "completed and planned missions are separate tables",
     "launch cadence is derived only from completed mission dates",
